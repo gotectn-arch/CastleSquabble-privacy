@@ -1,33 +1,467 @@
-Castle Squabble – Privacy Policy
-Last updated: December 17, 2026
 
-This policy explains what information the Castle Squabble mobile game ("the app") uses, why, and the choices you have.
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-1. Information we do not collect
-The app has no accounts, no sign-in and no game server. We do not ask for your name, email address, contacts, location, photos, camera or microphone. Player names you type for a match stay on your device.
+  <meta name="description" content="Consultez la politique de confidentialité de Castle Squabble : données utilisées, publicité Google AdMob, confidentialité et droits des utilisateurs.">
 
-2. Information stored on your device
-The app saves your settings (sound, language), game progress, statistics and an unfinished match in a file on your device. This file is never sent to us. You can erase it with Settings → Reset progress or by uninstalling the app.
+  <meta name="theme-color" content="#171c2e">
 
-3. Advertising
-The app shows ads provided by Google AdMob. To show and measure ads, and to prevent fraud, Google may collect and process information such as your device's advertising ID, IP address, device model, operating system, and how you interact with ads. Google's use of this information is described in its own policy: How Google uses information from sites or apps that use its services and the Google Privacy Policy.
+  <title>Politique de confidentialité | Castle Squabble</title>
 
-Where required by law (for example in the European Economic Area, the United Kingdom and Switzerland), the app asks for your consent before personalized ads are shown. You can change your choice at any time in Settings → Privacy & ad choices. You can also reset or delete your advertising ID in your device settings (Settings → Google → Ads or Settings → Privacy → Ads on most Android phones).
+  <style>
+    :root {
+      --bg: #101525;
+      --surface: #1a2238;
+      --surface-light: #222d46;
+      --gold: #e8bd69;
+      --gold-light: #f5d998;
+      --text: #edf0f7;
+      --muted: #aeb8cb;
+      --border: rgba(255,255,255,.09);
+    }
 
-4. Children
-The app is not directed at children under 13, and we do not knowingly collect personal information from children. If you believe a child has provided personal information, contact us and we will help remove it.
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-5. Data sharing and selling
-We do not sell your personal information. Apart from the advertising described above, the app does not share information with third parties.
+    html {
+      scroll-behavior: smooth;
+    }
 
-6. Security and retention
-Game data stays on your device until you reset it or uninstall the app. Information collected by Google for advertising is kept according to Google's policies.
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      background:
+        radial-gradient(ellipse at top, #273451 0%, transparent 55%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 40px 18px;
+    }
 
-7. Your rights
-Depending on where you live, you may have rights to access, correct or delete personal information, or to object to its processing. Because we do not hold personal data on our side, most requests can be handled with the in-app controls above; for anything else, contact us.
+    .container {
+      max-width: 900px;
+      margin: auto;
+    }
 
-8. Changes to this policy
-We may update this policy. The new version will be posted on this page with a new "Last updated" date.
+    header {
+      text-align: center;
+      padding: 45px 25px;
+      margin-bottom: 30px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      background: linear-gradient(145deg, #25334e, #182137);
+      box-shadow: 0 15px 45px rgba(0,0,0,.2);
+    }
 
-9. Contact
-Questions about this policy: chehibiAbdelkader1994@gmail.com
+    .logo {
+      font-size: 42px;
+      margin-bottom: 12px;
+    }
+
+    .game-name {
+      color: var(--gold);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: clamp(27px, 5vw, 40px);
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .updated {
+      display: inline-block;
+      padding: 7px 15px;
+      border-radius: 30px;
+      background: rgba(232,189,105,.12);
+      color: var(--gold-light);
+      font-size: 13px;
+    }
+
+    .intro {
+      color: var(--muted);
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 30px;
+    }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 25px 28px;
+      margin-bottom: 16px;
+      transition: border-color .2s, transform .2s;
+    }
+
+    .section:hover {
+      border-color: rgba(232,189,105,.35);
+      transform: translateY(-2px);
+    }
+
+    .section h2 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--gold-light);
+      font-size: 19px;
+      margin-bottom: 13px;
+    }
+
+    .number {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: rgba(232,189,105,.13);
+      color: var(--gold);
+      font-size: 14px;
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--gold-light);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+      transition: color .2s;
+    }
+
+    a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .highlight {
+      background: var(--surface-light);
+      border-left: 3px solid var(--gold);
+      padding: 14px 17px;
+      border-radius: 5px;
+      margin-top: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 15px 10px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    footer .brand {
+      color: var(--gold);
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 20px 12px;
+      }
+
+      header {
+        padding: 35px 18px;
+      }
+
+      .section {
+        padding: 20px 17px;
+      }
+
+      .section h2 {
+        font-size: 17px;
+      }
+
+      p {
+        font-size: 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <header>
+      <div class="logo" aria-hidden="true">🏰</div>
+      <div class="game-name">Castle Squabble</div>
+      <h1>Politique de confidentialité</h1>
+      <span class="updated">
+        Dernière mise à jour : 17 décembre 2026
+      </span>
+    </header>
+
+    <div class="intro">
+      <p>
+        Votre confidentialité est importante pour nous.
+        Cette politique explique quelles informations le jeu mobile
+        <strong>Castle Squabble</strong> utilise, pourquoi elles sont
+        utilisées et quels choix vous sont proposés.
+      </p>
+    </div>
+
+    <section class="section">
+      <h2><span class="number">01</span> Informations que nous ne collectons pas</h2>
+
+      <p>
+        L'application ne dispose d'aucun système de compte utilisateur,
+        de connexion ou de serveur de jeu.
+      </p>
+
+      <p>
+        Nous ne vous demandons pas votre nom, votre adresse e-mail,
+        vos contacts, votre localisation, vos photos, ni l'accès
+        à votre appareil photo ou à votre microphone.
+      </p>
+
+      <p>
+        Les noms des joueurs que vous saisissez pour une partie
+        restent stockés localement sur votre appareil.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">02</span> Informations stockées sur votre appareil</h2>
+
+      <p>
+        L'application enregistre localement certaines informations
+        nécessaires à son fonctionnement :
+      </p>
+
+      <p>
+        <strong>• Paramètres :</strong> préférences sonores et langue.<br>
+        <strong>• Progression :</strong> avancement dans le jeu.<br>
+        <strong>• Statistiques :</strong> résultats et historique des parties.<br>
+        <strong>• Partie en cours :</strong> informations permettant de reprendre
+        une partie inachevée.
+      </p>
+
+      <p>
+        Ces informations sont conservées dans un fichier sur votre appareil
+        et ne sont jamais envoyées à nos serveurs.
+      </p>
+
+      <div class="highlight">
+        <p>
+          <strong>Suppression des données :</strong>
+          vous pouvez supprimer ces informations en utilisant
+          Paramètres → Réinitialiser la progression, ou en désinstallant
+          l'application.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">03</span> Publicité et Google AdMob</h2>
+
+      <p>
+        Castle Squabble utilise <strong>Google AdMob</strong> pour afficher
+        des publicités.
+      </p>
+
+      <p>
+        Afin de diffuser et mesurer les publicités et de prévenir les
+        activités frauduleuses, Google peut collecter et traiter certaines
+        informations, notamment :
+      </p>
+
+      <p>
+        • L'identifiant publicitaire de votre appareil.<br>
+        • Votre adresse IP.<br>
+        • Le modèle de votre appareil.<br>
+        • Le système d'exploitation utilisé.<br>
+        • Vos interactions avec les publicités.
+      </p>
+
+      <p>
+        Ces informations sont traitées conformément aux politiques
+        de confidentialité de Google.
+      </p>
+
+      <p>
+        Pour en savoir plus :
+      </p>
+
+      <p>
+        <a href="https://policies.google.com/technologies/partner-sites"
+           target="_blank" rel="noopener noreferrer">
+          Comment Google utilise les informations provenant des sites
+          ou applications partenaires →
+        </a>
+      </p>
+
+      <p>
+        <a href="https://policies.google.com/privacy"
+           target="_blank" rel="noopener noreferrer">
+          Politique de confidentialité de Google →
+        </a>
+      </p>
+
+      <p>
+        Lorsque la législation l'exige, notamment dans l'Espace économique
+        européen, au Royaume-Uni et en Suisse, l'application demande
+        votre consentement avant d'afficher des publicités personnalisées.
+      </p>
+
+      <p>
+        Vous pouvez modifier votre choix à tout moment dans :
+        <strong>Paramètres → Confidentialité et choix publicitaires.</strong>
+      </p>
+
+      <p>
+        Vous pouvez également réinitialiser ou supprimer votre identifiant
+        publicitaire depuis les paramètres de votre appareil Android,
+        généralement dans :
+        <strong>Paramètres → Google → Annonces</strong> ou
+        <strong>Paramètres → Confidentialité → Annonces.</strong>
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">04</span> Protection des enfants</h2>
+
+      <p>
+        Castle Squabble n'est pas destiné aux enfants de moins de 13 ans.
+        Nous ne collectons pas sciemment d'informations personnelles
+        auprès d'enfants.
+      </p>
+
+      <p>
+        Si vous pensez qu'un enfant nous a fourni des informations
+        personnelles, veuillez nous contacter afin que nous puissions
+        examiner votre demande et prendre les mesures appropriées.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">05</span> Partage et vente des données</h2>
+
+      <p>
+        Nous ne vendons aucune information personnelle.
+      </p>
+
+      <p>
+        En dehors du traitement des informations nécessaire au fonctionnement
+        des services publicitaires Google AdMob, l'application ne partage
+        pas vos informations avec des tiers.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">06</span> Sécurité et conservation des données</h2>
+
+      <p>
+        Les données relatives au jeu restent sur votre appareil jusqu'à
+        leur suppression manuelle, à la réinitialisation de votre progression
+        ou à la désinstallation de l'application.
+      </p>
+
+      <p>
+        Les informations collectées par Google dans le cadre de la publicité
+        sont conservées conformément aux règles et politiques de conservation
+        des données de Google.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">07</span> Vos droits et vos choix</h2>
+
+      <p>
+        Selon votre pays de résidence, vous pouvez disposer de droits
+        concernant vos informations personnelles, notamment le droit
+        d'accès, de rectification, de suppression ou d'opposition
+        à certains traitements.
+      </p>
+
+      <p>
+        Comme nous ne conservons pas de données personnelles sur nos propres
+        serveurs, la plupart des actions concernant les données du jeu
+        peuvent être effectuées directement depuis les paramètres
+        de l'application ou de votre appareil.
+      </p>
+
+      <p>
+        Pour toute autre question ou demande relative à votre confidentialité,
+        vous pouvez nous contacter à l'adresse indiquée ci-dessous.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">08</span> Modifications de cette politique</h2>
+
+      <p>
+        Nous pouvons mettre à jour cette politique de confidentialité
+        à tout moment afin de refléter les évolutions de l'application,
+        de ses fonctionnalités ou des exigences légales.
+      </p>
+
+      <p>
+        Toute nouvelle version sera publiée sur cette page avec une
+        date de mise à jour actualisée.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">09</span> Nous contacter</h2>
+
+      <p>
+        Pour toute question concernant cette politique de confidentialité
+        ou le traitement de vos informations, contactez-nous par e-mail :
+      </p>
+
+      <div class="highlight">
+        <p>
+          <strong>Adresse de contact :</strong><br>
+          <a href="mailto:chehibiAbdelkader1994@gmail.com">
+            chehibiAbdelkader1994@gmail.com
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <p class="brand">🏰 CASTLE SQUABBLE</p>
+      <p>© 2026 Castle Squabble. Tous droits réservés.</p>
+      <p>Merci de jouer avec nous !</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
